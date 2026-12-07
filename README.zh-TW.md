@@ -54,6 +54,7 @@ Pele 是一個開源 JavaScript 函式庫，能把 Mermaid 圖表渲染成 SVG�
 - [安全性](https://pele.run/security) — 不受信任圖表、錯誤、連結、樣式與圖示的處理指引。
 - [npm 套件](https://www.npmjs.com/package/pele) — 套件資訊與安裝說明。
 - [Releases](https://github.com/obsidianmd/pele/releases) — 版本說明與版本歷史。
+- [GitHub topic：pele](https://github.com/topics/pele) — 標記為 `pele` 的公開儲存庫。
 
 ## 在 coding tool 中使用 Pele
 
@@ -112,6 +113,9 @@ Agent 整合的實務建議：
 | [dsh-pele-plugin](https://github.com/yyyyaaa/dsh-pele-plugin) | DeepSeek Harness bundle，在 host 端以 Pele 驗證 Mermaid，並在對話中渲染可套主題的卡片。 | DeepSeek Harness |
 | [dsh-pele-mermaid](https://github.com/Farewe1ll/dsh-pele-mermaid) | DeepSeek Harness 網頁客戶端外掛，用 Pele 渲染明確的 `mermaid` fence。 | DeepSeek Harness |
 | [mmd-viz](https://github.com/phil65/mmd-viz) | 把 Mermaid 轉成零 JavaScript 的動畫 SVG，適合 README 與文件；由 Pele 驅動。 | CLI、靜態文件 |
+| [Cursor statechart skill](https://github.com/cursor/plugins/blob/main/pstack/skills/statechart/references/render.md) | Cursor 官方外掛儲存庫中的技能，會用 Pele 渲染 `.mmd` 圖表，並把 `PeleError` 細節回報給操作者。 | Cursor |
+| [pele.el](https://github.com/LuciusChen/pele.el) | Emacs 套件，可編輯 Mermaid 並以 Pele 即時預覽 SVG；支援 Org 與 Markdown，不需要 Mermaid CLI 或瀏覽器。 | Emacs |
+| [agent-shell-mermaid.el](https://github.com/regadas/agent-shell-mermaid.el) | 在 `agent-shell` buffer 中以 Pele 行內渲染 Mermaid fence，失敗時退回 `mmdc`。 | Emacs agent-shell |
 
 ## Obsidian 外掛
 
@@ -119,6 +123,9 @@ Obsidian 1.15 以後預設以 Pele 渲染 Mermaid。以下外掛在其上增加�
 
 - [Advanced Mermaid](https://github.com/indubyagee/advanced-mermaid) — 為 `mermaid` 與 `pele` 區塊提供行內編輯器、主題感知預設樣式與 SVG/PNG 匯出，使用 Pele 1.12.0。僅限桌面版。
 - [Auto Beautiful Mermaid](https://github.com/rxdxxxx/obsidian-auto-beautiful-mermaid) — 在筆記中比較 Beautiful、Pele 與 Mermaid.js 版面，並可為每張圖選擇渲染器。
+- [Volcanic](https://github.com/kenroy/volcanic) — 視覺化拖放 Mermaid 編輯器，即時預覽由 Pele 渲染；存回一般的 `mermaid` 區塊。
+- [Pele Editor](https://github.com/alexhallajian/pele-editor-releases) — 在 Obsidian 中為 Pele 渲染的圖表套用樣式、動畫與匯出，並把樣式寫回 Mermaid 區塊。
+- [LexiSide](https://github.com/kimahtio/lexiside) — 單字側邊面板，其字彙地圖在可用時以 Pele 渲染，否則退回 Obsidian 內建渲染器。
 
 ## 建置時與文件整合
 
@@ -162,6 +169,13 @@ Obsidian 1.15 以後預設以 Pele 渲染 Mermaid。以下外掛在其上增加�
 - [@bobril/pele](https://github.com/bobril/pele) — Bobril 框架的 Pele Mermaid 圖表元件，另有 `@bobril/mdx-pele` 程式碼區塊安裝器。
 - [@bigmistqke/canon-plugin-pele](https://github.com/bigmistqke/skills) — 把 canon 的推導過程畫成 Mermaid 文字或 Pele 渲染的 SVG。
 - [mmd-viz](https://github.com/phil65/mmd-viz) — 為 GitHub README 與靜態文件產生具樣式、可動畫的 SVG，支援明暗主題。
+- [Markdown Preview Enhanced](https://github.com/shd101wyy/markdown-preview-enhanced) — 除 `mermaid` 外也支援 `pele` 程式碼區塊，由 Pele 渲染並取用頁面主題顏色。VS Code。
+- [Raycast Pele](https://github.com/raycast/extensions/tree/master/extensions/pele) — Raycast 擴充，可把選取文字、剪貼簿或編輯器中的 Mermaid 渲染成主題化 PNG/SVG，並提供 `generate-diagram` 工具。
+- [Eos](https://github.com/campfireshuffle/eos) — 儲存在瀏覽器、由 Pele 渲染的本機優先 Mermaid 編輯器，可讓 agent 透過 WebMCP 操作。
+- [Pele Editor 線上版](https://peleeditor.com) — 線上 Mermaid 編輯器，提供即時 Pele 預覽與 SVG/PNG/JPG/WebP/PDF 匯出，不需帳號。
+- [plannotator](https://github.com/backnotprop/plannotator) — agent 工作區，以 Pele 作為 Mermaid fence 的第二渲染引擎，失敗時退回 Mermaid.js。
+- [holocron](https://github.com/remorses/holocron) — 以 Vite 外掛形式提供的開源 Mintlify 替代品；在瀏覽器中以 Pele 渲染頁面圖表。
+- [logseq-pele](https://github.com/b-yp/logseq-pele) — Logseq 外掛，以 Pele 渲染 `mermaid` 與 `pele` 區塊，支援主題適配與 SVG/PNG 匯出。
 
 ## 附加元件、版面與移植
 

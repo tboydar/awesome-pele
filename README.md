@@ -54,6 +54,7 @@ Highlights:
 - [Security](https://pele.run/security) — guidance for untrusted diagrams, errors, links, styles, and icons.
 - [npm package](https://www.npmjs.com/package/pele) — package metadata and install instructions.
 - [Releases](https://github.com/obsidianmd/pele/releases) — release notes and version history.
+- [GitHub topic: pele](https://github.com/topics/pele) — public repositories tagged with `pele`.
 
 ## Using Pele from coding tools
 
@@ -112,6 +113,9 @@ Practical guidance for agent integrations:
 | [dsh-pele-plugin](https://github.com/yyyyaaa/dsh-pele-plugin) | DeepSeek Harness bundle that validates Mermaid with Pele on the host and renders themeable cards in chat. | DeepSeek Harness |
 | [dsh-pele-mermaid](https://github.com/Farewe1ll/dsh-pele-mermaid) | DeepSeek Harness web client plugin that renders explicit `mermaid` fences with Pele. | DeepSeek Harness |
 | [mmd-viz](https://github.com/phil65/mmd-viz) | Turns Mermaid into zero-JavaScript animated SVGs for READMEs and docs; powered by Pele. | CLI, static docs |
+| [Cursor statechart skill](https://github.com/cursor/plugins/blob/main/pstack/skills/statechart/references/render.md) | Skill in Cursor's official plugins repository that renders `.mmd` charts with Pele and reports `PeleError` details to the operator. | Cursor |
+| [pele.el](https://github.com/LuciusChen/pele.el) | Emacs package for editing Mermaid and previewing live SVG with Pele; supports Org and Markdown without Mermaid CLI or a browser. | Emacs |
+| [agent-shell-mermaid.el](https://github.com/regadas/agent-shell-mermaid.el) | Renders fenced Mermaid diagrams inline in `agent-shell` buffers with Pele, falling back to `mmdc`. | Emacs agent-shell |
 
 ## Obsidian plugins
 
@@ -119,6 +123,9 @@ Obsidian 1.15 and later render Mermaid with Pele by default. These plugins add e
 
 - [Advanced Mermaid](https://github.com/indubyagee/advanced-mermaid) — inline editor, theme-aware presets, and SVG/PNG export for `mermaid` and `pele` blocks using Pele 1.12.0. Desktop only.
 - [Auto Beautiful Mermaid](https://github.com/rxdxxxx/obsidian-auto-beautiful-mermaid) — compares Beautiful, Pele, and Mermaid.js layouts inside a note and lets you choose a renderer per diagram.
+- [Volcanic](https://github.com/kenroy/volcanic) — visual drag-and-drop Mermaid editor with a live preview rendered by Pele; saves ordinary `mermaid` blocks.
+- [Pele Editor](https://github.com/alexhallajian/pele-editor-releases) — styles, animates, and exports Pele-rendered diagrams inside Obsidian, writing styling back to the Mermaid block.
+- [LexiSide](https://github.com/kimahtio/lexiside) — vocabulary side panel whose word map uses Pele when available, with Obsidian's built-in renderer as fallback.
 
 ## Build-time and documentation integrations
 
@@ -162,6 +169,13 @@ Render Mermaid fences to static SVG at build time, so the browser ships no rende
 - [@bobril/pele](https://github.com/bobril/pele) — Pele Mermaid diagram component for the Bobril framework, with a companion `@bobril/mdx-pele` code-block installer.
 - [@bigmistqke/canon-plugin-pele](https://github.com/bigmistqke/skills) — draws canon derivations as Mermaid text or Pele-rendered SVG.
 - [mmd-viz](https://github.com/phil65/mmd-viz) — generates styled, animated SVGs for GitHub READMEs and static docs, with light and dark themes.
+- [Markdown Preview Enhanced](https://github.com/shd101wyy/markdown-preview-enhanced) — supports `pele` code fences alongside `mermaid`, rendered by Pele with colors from the page theme. VS Code.
+- [Raycast Pele](https://github.com/raycast/extensions/tree/master/extensions/pele) — Raycast extension that renders Mermaid from selected text, the clipboard, or an editor to themed PNG/SVG; also exposes a `generate-diagram` tool.
+- [Eos](https://github.com/campfireshuffle/eos) — local-first Mermaid editor stored in the browser, rendered by Pele, and drivable by agents over WebMCP.
+- [Pele Editor web](https://peleeditor.com) — online Mermaid editor with live Pele preview and SVG/PNG/JPG/WebP/PDF export; no account required.
+- [plannotator](https://github.com/backnotprop/plannotator) — agent workspace that uses Pele as a second diagram engine for Mermaid fences, with Mermaid.js as fallback.
+- [holocron](https://github.com/remorses/holocron) — open-source Mintlify replacement as a Vite plugin; renders page diagrams with Pele in the browser.
+- [logseq-pele](https://github.com/b-yp/logseq-pele) — Logseq plugin that renders `mermaid` and `pele` fences with Pele, with theme adaptation and SVG/PNG export.
 
 ## Add-ons, layouts, and ports
 
