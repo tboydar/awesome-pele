@@ -6,7 +6,7 @@
 
 一份精選清單，收錄 [Pele](https://pele.run/) 的工具、整合與資源。Pele 是 Obsidian 團隊開發、零執行期相依的 Mermaid 渲染器。內容涵蓋 coding agent 技能、命令列渲染工具、編輯器外掛，以及靜態網站與 Markdown 流程的建置時整合。
 
-Pele 會把 [Mermaid](https://mermaid.js.org/) 圖表渲染成 SVG。它體積小、同步執行、沒有執行期相依，並以 CSS 變數控制顏色與字型。Obsidian 1.15 已把 Pele 作為內建的 Mermaid 渲染器。
+Pele 會把 [Mermaid](https://mermaid.js.org/) 圖表渲染成 SVG。它體積小、同步執行、沒有執行期相依，並以 CSS 變數控制顏色與字型。[Obsidian 1.15](https://obsidian.md/changelog/2026-11-02-desktop-v1.15.0/) 已把 Pele 作為內建的 Mermaid 渲染器。
 
 > 本清單不是 Obsidian 官方專案。社群專案僅供探索，使用前請自行評估。
 

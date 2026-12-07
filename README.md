@@ -6,7 +6,7 @@ English | [繁體中文](README.zh-TW.md)
 
 A curated list of tools, integrations, and resources for [Pele](https://pele.run/), the dependency-free Mermaid renderer from the Obsidian team. It covers coding-agent skills, command-line renderers, editor plugins, and build-time integrations for static-site and Markdown pipelines.
 
-Pele renders [Mermaid](https://mermaid.js.org/) diagrams to SVG. It is small, synchronous, has no runtime dependencies, and uses CSS variables for colors and fonts. Obsidian 1.15 uses Pele as its built-in Mermaid renderer.
+Pele renders [Mermaid](https://mermaid.js.org/) diagrams to SVG. It is small, synchronous, has no runtime dependencies, and uses CSS variables for colors and fonts. [Obsidian 1.15](https://obsidian.md/changelog/2026-11-02-desktop-v1.15.0/) uses Pele as its built-in Mermaid renderer.
 
 > This list is not an official Obsidian project. Community projects are listed for discovery; evaluate each project before use.
 
