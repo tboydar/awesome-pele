@@ -260,6 +260,23 @@ const { svg } = await renderAsync(source);
 
 進入點細節、選項與錯誤處理請見 [API 參考](https://pele.run/api)。
 
+## 比較兩種渲染器的小圖
+
+將同一份 [Mermaid 流程圖](https://mermaid.js.org/syntax/flowchart.html) 放進編輯器預覽與文件建置流程。這張圖刻意混用中英文，方便對照字型和排版。
+
+```mermaid
+flowchart LR
+  A["草稿 Draft"] --> B{"已審核 Approved?"}
+  B -->|Yes| C["發布 Publish"]
+  B -->|No| A
+```
+
+- 先數三個節點與三條有向邊。`No` 的箭頭應該回到「草稿」。
+- 比對預覽和匯出的 SVG，查看問號與每個中文標籤的最後一個字有沒有被截斷。若只有匯出的圖出錯，請把它和語法解析失敗分開記錄。
+- 切換明暗背景，記下渲染器版本、字型和輸出格式。
+
+這張圖供讀者自行測試。收錄在清單中不代表該工具已通過這項檢查。
+
 ## 主題設定
 
 在圖表或父元素上設定 CSS 變數：

@@ -260,6 +260,25 @@ const { svg } = await renderAsync(source);
 
 See the [API reference](https://pele.run/api) for entry-point details, options, and error handling.
 
+## A small comparison for two renderers
+
+Paste this same [Mermaid flowchart](https://mermaid.js.org/syntax/flowchart.html) into the editor preview and the build-time integration you are evaluating. The quoted labels deliberately mix Chinese and English.
+
+```mermaid
+flowchart LR
+  A["草稿 Draft"] --> B{"已審核 Approved?"}
+  B -->|Yes| C["發布 Publish"]
+  B -->|No| A
+```
+
+Check three things in the exported SVG and the editor.
+
+- Count three nodes and three directed edges. The **No** edge should point back to the draft.
+- Inspect the question mark and the last character of each Chinese label at normal size. Clipping that appears only after export is worth reporting separately from a parse error.
+- Switch between light and dark backgrounds. Record the renderer version, font and output format beside each result.
+
+This is a comparison fixture. An entry in this list does not imply that it passed the check.
+
 ## Theming
 
 Set CSS variables on the diagram or a parent element:
